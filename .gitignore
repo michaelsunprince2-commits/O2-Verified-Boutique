@@ -1,0 +1,18 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Runtime data
+storage/sessions/*
+uploads/profiles/*
+
+# Database exports containing live/local data
+database/*_export_*.sql
+database/*_host_import_*.sql
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+

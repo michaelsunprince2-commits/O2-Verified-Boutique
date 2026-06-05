@@ -1,0 +1,10 @@
+RewriteEngine On
+
+RewriteRule ^product/([0-9]+)-[a-z0-9-]+/?$ product.php?id=$1 [L,QSA]
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+Options -Indexes
+
+<FilesMatch "^(config|db)\.php$">
+    Require all denied
+</FilesMatch>
